@@ -1,0 +1,33 @@
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Data directories
+data/
+logs/
+bleve-indexes/
+client-plugins/
+plugins/
+
+# Configuration with sensitive data
+config/config.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Docker volumes
+*.pid
+
+# Claude AI
+.claude/
